@@ -25,7 +25,7 @@ def create_ticket(data: TicketIn, db: Session = Depends(get_db), ctx: TenantCont
 
 @router.get('')
 def list_tickets(db: Session = Depends(get_db), ctx: TenantContext = Depends(get_tenant_context)):
-    return [present(x) for x in TenantRepository(db, ctx).list(Ticket)]
+    return [present(x) for x in TenantRepository(db, ctx).get_all(Ticket)]
 
 
 @router.get('/{ticket_id}')

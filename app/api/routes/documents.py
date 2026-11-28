@@ -11,6 +11,11 @@ from app.services.documents import extract_text, chunk_text
 from app.services.embeddings import get_embedder
 from app.services.vectors import get_vector_store
 from app.services.retrieval import DenseRetriever
+from app.services.retrieval import DenseRetriever, HybridRetriever, SparseRetriever
+from typing import Literal
+from app.services.retrieval import DenseRetriever, HybridRetriever, SparseRetriever
+from app.services.reranking import rerank
+
 
 router = APIRouter(tags=['knowledge-base'])
 
@@ -66,7 +71,7 @@ def upload_document(
 
 @router.get('/documents')
 def list_documents(db: Session = Depends(get_db), ctx: TenantContext = Depends(get_tenant_context)):
-    return [present(x) for x in TenantRepository(db, ctx).list(KBDocument)]
+    return [present(x) for x in TenantRepository(db, ctx).get_all(KBDocument)]
 
 
 @router.get('/documents/{document_id}')
@@ -101,10 +106,42 @@ def delete_document(document_id: str, db: Session = Depends(get_db), ctx: Tenant
     db.commit()
 
 
-@router.post('/knowledge/search')
-def search(data: SearchIn, ctx: TenantContext = Depends(get_tenant_context),
-           embedder=Depends(get_embedder), vectors=Depends(get_vector_store)):
+
+@router.post("/knowledge/search")
+def search(
+    data: SearchIn,
+    ctx: TenantContext = Depends(get_tenant_context),
+    db: Session = Depends(get_db),
+    embedder=Depends(get_embedder),
+    vectors=Depends(get_vector_store),
+    mode: Literal["dense", "hybrid", "hybrid_rerank"] = "dense",
+):
+    dense = DenseRetriever(embedder, vectors)
+
     try:
-        return {'results': DenseRetriever(embedder, vectors).search(ctx.tenant_id, data.query, data.limit)}
+        if mode == "dense":
+            results = dense.search(ctx.tenant_id, data.query, data.limit)
+
+        else:
+            hybrid = HybridRetriever(
+                dense,
+                SparseRetriever(db, ctx),
+            )
+
+            if mode == "hybrid":
+                results = hybrid.search(
+                    ctx.tenant_id, data.query, data.limit
+                )
+            else:
+                candidates = hybrid.search(
+                    ctx.tenant_id, data.query, limit=20
+                )
+                results = rerank(data.query, candidates, data.limit)
+
+        return {"results": results}
+
     except Exception as exc:
-        raise HTTPException(503, 'Search dependency unavailable') from exc
+        raise HTTPException(
+            status_code=503,
+            detail="Search dependency unavailable",
+        ) from exc
