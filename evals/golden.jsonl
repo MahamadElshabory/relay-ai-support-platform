@@ -1,0 +1,45 @@
+{"id": "REL-Q001", "question": "How many days after delivery can I return a sealed item?", "expected_source": "refund_policy.md", "category": "refund_policy"}
+{"id": "REL-Q002", "question": "I opened the box but never used the product. Does the ordinary return policy allow that?", "expected_source": "refund_policy.md", "category": "refund_policy"}
+{"id": "REL-Q003", "question": "How quickly will I get the prepaid return label after the return is approved?", "expected_source": "refund_policy.md", "category": "refund_policy"}
+{"id": "REL-Q004", "question": "When does the seven-business-day refund timeline start?", "expected_source": "refund_policy.md", "category": "refund_policy"}
+{"id": "REL-Q005", "question": "Can I return a final-sale product just because I changed my mind?", "expected_source": "refund_policy.md", "category": "refund_policy"}
+{"id": "REL-Q006", "question": "My monitor arrived cracked this morning. What is the deadline for reporting damage?", "expected_source": "damaged_items.md", "category": "damaged_items"}
+{"id": "REL-Q007", "question": "What photos do I need to send to support for a broken-on-arrival item?", "expected_source": "damaged_items.md", "category": "damaged_items"}
+{"id": "REL-Q008", "question": "Can I ask for a replacement rather than a refund if the package arrived damaged?", "expected_source": "damaged_items.md", "category": "damaged_items"}
+{"id": "REL-Q009", "question": "Should I send the broken product back immediately before contacting support?", "expected_source": "damaged_items.md", "category": "damaged_items"}
+{"id": "REL-Q010", "question": "How long should I keep the packaging for a damaged delivery?", "expected_source": "damaged_items.md", "category": "damaged_items"}
+{"id": "REL-Q011", "question": "How long does standard delivery take once my parcel is dispatched?", "expected_source": "shipping_and_delivery.md", "category": "shipping_and_delivery"}
+{"id": "REL-Q012", "question": "How soon should an express shipment arrive after dispatch?", "expected_source": "shipping_and_delivery.md", "category": "shipping_and_delivery"}
+{"id": "REL-Q013", "question": "I have a dispatch email but the tracking page is blank. How long can updates take?", "expected_source": "shipping_and_delivery.md", "category": "shipping_and_delivery"}
+{"id": "REL-Q014", "question": "The delivery date passed two working days ago and nothing arrived. What should I do?", "expected_source": "shipping_and_delivery.md", "category": "shipping_and_delivery"}
+{"id": "REL-Q015", "question": "Are international import duties covered by the shipping charge at checkout?", "expected_source": "shipping_and_delivery.md", "category": "shipping_and_delivery"}
+{"id": "REL-Q016", "question": "Can I cancel an order that has not been packed yet?", "expected_source": "order_changes.md", "category": "order_changes"}
+{"id": "REL-Q017", "question": "I entered the wrong delivery address and the item has not shipped. Can support change it?", "expected_source": "order_changes.md", "category": "order_changes"}
+{"id": "REL-Q018", "question": "Can you merge my two separate purchases into one shipment?", "expected_source": "order_changes.md", "category": "order_changes"}
+{"id": "REL-Q019", "question": "Is it possible to cancel a pre-order before the warehouse starts packing it?", "expected_source": "order_changes.md", "category": "order_changes"}
+{"id": "REL-Q020", "question": "The tracking says shipped. Can I still edit or cancel that order?", "expected_source": "order_changes.md", "category": "order_changes"}
+{"id": "REL-Q021", "question": "How long is the forgot-password link valid?", "expected_source": "account_access.md", "category": "account_access"}
+{"id": "REL-Q022", "question": "What happens after five incorrect password attempts?", "expected_source": "account_access.md", "category": "account_access"}
+{"id": "REL-Q023", "question": "I lost my authenticator phone. Is there another way to pass the second factor?", "expected_source": "account_access.md", "category": "account_access"}
+{"id": "REL-Q024", "question": "Do I need to confirm both addresses when changing my account email?", "expected_source": "account_access.md", "category": "account_access"}
+{"id": "REL-Q025", "question": "Can support tell me what my current password is?", "expected_source": "account_access.md", "category": "account_access"}
+{"id": "REL-Q026", "question": "Which payment cards and wallets are supported at checkout?", "expected_source": "payments_and_invoices.md", "category": "payments_and_invoices"}
+{"id": "REL-Q027", "question": "I see a pending card authorization, not a final charge. When should it disappear?", "expected_source": "payments_and_invoices.md", "category": "payments_and_invoices"}
+{"id": "REL-Q028", "question": "I was charged twice for the same order. How long do I have to report it?", "expected_source": "payments_and_invoices.md", "category": "payments_and_invoices"}
+{"id": "REL-Q029", "question": "Where do I download a VAT receipt after paying?", "expected_source": "payments_and_invoices.md", "category": "payments_and_invoices"}
+{"id": "REL-Q030", "question": "Can I add my coupon code to an order I already paid for?", "expected_source": "payments_and_invoices.md", "category": "payments_and_invoices"}
+{"id": "REL-Q031", "question": "Does the monthly plan renew without me doing anything?", "expected_source": "subscriptions.md", "category": "subscriptions"}
+{"id": "REL-Q032", "question": "When must I cancel to prevent the next subscription payment?", "expected_source": "subscriptions.md", "category": "subscriptions"}
+{"id": "REL-Q033", "question": "If I cancel today, do I lose access immediately?", "expected_source": "subscriptions.md", "category": "subscriptions"}
+{"id": "REL-Q034", "question": "Will my free trial start charging me after seven days?", "expected_source": "subscriptions.md", "category": "subscriptions"}
+{"id": "REL-Q035", "question": "If I switch to a cheaper plan now, when does that change take effect?", "expected_source": "subscriptions.md", "category": "subscriptions"}
+{"id": "REL-Q036", "question": "How many months of coverage do electronics have after delivery?", "expected_source": "warranty.md", "category": "warranty"}
+{"id": "REL-Q037", "question": "Which details must I provide when filing a manufacturing-defect warranty claim?", "expected_source": "warranty.md", "category": "warranty"}
+{"id": "REL-Q038", "question": "Who inspects or repairs covered manufacturing faults?", "expected_source": "warranty.md", "category": "warranty"}
+{"id": "REL-Q039", "question": "Is damage from dropping my phone into water covered by the limited warranty?", "expected_source": "warranty.md", "category": "warranty"}
+{"id": "REL-Q040", "question": "Does receiving a warranty replacement restart the full warranty period?", "expected_source": "warranty.md", "category": "warranty"}
+{"id": "REL-Q041", "question": "Can I pay with a gift card inside a physical store?", "expected_source": "gift_cards.md", "category": "gift_cards"}
+{"id": "REL-Q042", "question": "Where can I see how much money is left on my gift card?", "expected_source": "gift_cards.md", "category": "gift_cards"}
+{"id": "REL-Q043", "question": "Does a gift voucher issued in February 2025 have an expiration date?", "expected_source": "gift_cards.md", "category": "gift_cards"}
+{"id": "REL-Q044", "question": "Can I get my redeemed gift card refunded?", "expected_source": "gift_cards.md", "category": "gift_cards"}
+{"id": "REL-Q045", "question": "Can I purchase a new gift card using the balance of another gift card?", "expected_source": "gift_cards.md", "category": "gift_cards"}

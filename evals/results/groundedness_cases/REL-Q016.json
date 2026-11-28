@@ -1,0 +1,53 @@
+{
+  "id": "REL-Q016",
+  "question": "Can I cancel an order that has not been packed yet?",
+  "expected_source": "order_changes.md",
+  "answer_model": "gemma2:2b",
+  "evidence": [
+    {
+      "chunk_id": "d0fe97b9-16fd-441a-a73d-3cd1dd9f3d05",
+      "document_id": "f682bc69-eaac-4fbb-9258-11647b419ec9",
+      "source": "order_changes.md",
+      "content": "# Order Changes and Cancellations This is a fictional support policy for the Relay evaluation dataset. Customers may cancel an order **before it is packed**. A shipping address may be changed **before dispatch** by contacting support with the order number; once the courier has received the package, the address cannot be edited through Relay. **Two separate orders cannot be combined** into one shipment. A pre-order can also be canceled until packing begins. Once an order is marked **shipped**, it cannot be canceled or changed; the customer may use the standard returns process after delivery if eligible. An order confirmation email does not by itself mean the order is packed."
+    },
+    {
+      "chunk_id": "e1047516-b7fb-4262-8a13-2a83d3f9e7e9",
+      "document_id": "9ff808c8-6d1a-4cfc-961b-245d848627d2",
+      "source": "subscriptions.md",
+      "content": "# Subscription Plans and Renewals This is a fictional support policy for the Relay evaluation dataset. Monthly plans **renew automatically on the billing date**. To avoid the next renewal charge, cancel the subscription **before that date**. Cancellation stops future billing, but subscribers keep access until the **end of the paid billing period**. A free trial lasts **7 days** and then automatically converts to a paid plan unless canceled before the trial ends. **Plan downgrades take effect on the next billing cycle**; upgrades take effect immediately and may cause a prorated charge. A canceled subscription is not automatically refunded for unused days."
+    },
+    {
+      "chunk_id": "004948c8-8451-4eb6-86d4-78c12352727a",
+      "document_id": "95aa244f-1ca6-4dba-851e-7bd9c015a351",
+      "source": "shipping_and_delivery.md",
+      "content": "# Shipping and Delivery Guide This is a fictional support policy for the Relay evaluation dataset. **Standard shipping takes 3–5 business days after dispatch**; **express shipping takes 1–2 business days after dispatch**. Customers receive a tracking link by email when the package is dispatched. Tracking updates can take up to **24 hours** to appear. If a package has not arrived **2 business days after the estimated delivery date**, the customer should contact support for a missing-package investigation. Delivery times exclude weekends and public holidays. For international orders, **customs fees and import taxes are not included** in the checkout shipping price. This page concerns shipped orders, not editing an order before dispatch."
+    },
+    {
+      "chunk_id": "1ec9750b-8ee7-48e0-8c7f-d0493cd87f72",
+      "document_id": "592b1f5a-7969-4490-9125-d83dd60fa910",
+      "source": "damaged_items.md",
+      "content": "# Damaged or Defective Items on Arrival This is a fictional support policy for the Relay evaluation dataset. If an item arrives physically damaged or does not work on arrival, the customer must **report the issue within 72 hours of delivery**. The claim should include the order number and **clear photographs of the item and shipping packaging**. After verification, the customer may choose a **replacement or refund**. Customers must **keep all packaging for 14 days** and must not ship the damaged item back until support gives instructions. If a replacement is approved, it ships within **2 business days** after approval. This arrival-damage process is separate from the standard longer-term product warranty."
+    },
+    {
+      "chunk_id": "f4b244f3-f9c4-44c9-b71c-6d7a492c7274",
+      "document_id": "0913b14f-2196-40b7-b21d-61365635895b",
+      "source": "gift_cards.md",
+      "content": "# Gift Card Terms This is a fictional support policy for the Relay evaluation dataset. Gift-card codes may be redeemed at **online checkout only**, not in physical shops. Customers can view the remaining gift-card balance in their **account's Gift Cards section**. Gift cards issued **on or after 1 January 2025 do not expire**. Once a gift card has been redeemed, it is **non-refundable**. A gift card **cannot be used to buy another gift card**, but it can be applied toward eligible ordinary products. To redeem one, enter the code in the Gift Card field at checkout."
+    }
+  ],
+  "answer": "Yes. [1]  \"Customers may cancel an order **before it is packed**.\"",
+  "judge_model": "qwen2.5:3b",
+  "judgment": {
+    "claims": [
+      {
+        "claim": "Customers may cancel an order before it is packed.",
+        "status": "supported",
+        "evidence_ids": [
+          1
+        ],
+        "reason": "The evidence from 'order_changes.md' states, 'Customers may cancel an order before it is packed.'"
+      }
+    ]
+  },
+  "groundedness_score": 1.0
+}

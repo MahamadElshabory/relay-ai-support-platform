@@ -1,0 +1,53 @@
+{
+  "id": "REL-Q030",
+  "question": "Can I add my coupon code to an order I already paid for?",
+  "expected_source": "payments_and_invoices.md",
+  "answer_model": "gemma2:2b",
+  "evidence": [
+    {
+      "chunk_id": "e65164c2-6980-4d04-9b30-d717f583c6f8",
+      "document_id": "8f45cd80-65e2-4504-8aaf-1d7169e9d626",
+      "source": "payments_and_invoices.md",
+      "content": "# Payments and Invoices This is a fictional support policy for the Relay evaluation dataset. Relay's demo merchant accepts **Visa, Mastercard, and supported mobile wallets**. A **pending authorization hold** is not a completed charge and normally disappears within **3–7 business days**. If there are two completed charges for one order, customers should report the duplicate payment **within 60 days**. After payment, customers can download a **PDF VAT invoice** from their account's **Billing** section. A discount code must be applied at checkout and **cannot be retroactively applied after payment**. Requests to correct invoice details should be submitted within **30 days** of the invoice date."
+    },
+    {
+      "chunk_id": "f4b244f3-f9c4-44c9-b71c-6d7a492c7274",
+      "document_id": "0913b14f-2196-40b7-b21d-61365635895b",
+      "source": "gift_cards.md",
+      "content": "# Gift Card Terms This is a fictional support policy for the Relay evaluation dataset. Gift-card codes may be redeemed at **online checkout only**, not in physical shops. Customers can view the remaining gift-card balance in their **account's Gift Cards section**. Gift cards issued **on or after 1 January 2025 do not expire**. Once a gift card has been redeemed, it is **non-refundable**. A gift card **cannot be used to buy another gift card**, but it can be applied toward eligible ordinary products. To redeem one, enter the code in the Gift Card field at checkout."
+    },
+    {
+      "chunk_id": "47797072-ac0f-4a78-be9e-f73b8fb4da92",
+      "document_id": "68b019dc-a539-4a8c-8640-dec65484cd19",
+      "source": "refund_policy.md",
+      "content": "# Return and Refund Policy This is a fictional support policy for the Relay evaluation dataset. Unopened, unused products in their original packaging may be returned within **21 calendar days of delivery**. Customers must provide their order number as proof of purchase. A return label is emailed within **48 hours** after the return request is approved. Once the returned item is inspected, the refund is issued to the **original payment method within 7 business days**. Items marked **final sale** are not eligible for ordinary returns; defective-item exceptions are handled under the damaged-items procedure. Refund timelines start after inspection, not after the customer submits a request."
+    },
+    {
+      "chunk_id": "d0fe97b9-16fd-441a-a73d-3cd1dd9f3d05",
+      "document_id": "f682bc69-eaac-4fbb-9258-11647b419ec9",
+      "source": "order_changes.md",
+      "content": "# Order Changes and Cancellations This is a fictional support policy for the Relay evaluation dataset. Customers may cancel an order **before it is packed**. A shipping address may be changed **before dispatch** by contacting support with the order number; once the courier has received the package, the address cannot be edited through Relay. **Two separate orders cannot be combined** into one shipment. A pre-order can also be canceled until packing begins. Once an order is marked **shipped**, it cannot be canceled or changed; the customer may use the standard returns process after delivery if eligible. An order confirmation email does not by itself mean the order is packed."
+    },
+    {
+      "chunk_id": "e1047516-b7fb-4262-8a13-2a83d3f9e7e9",
+      "document_id": "9ff808c8-6d1a-4cfc-961b-245d848627d2",
+      "source": "subscriptions.md",
+      "content": "# Subscription Plans and Renewals This is a fictional support policy for the Relay evaluation dataset. Monthly plans **renew automatically on the billing date**. To avoid the next renewal charge, cancel the subscription **before that date**. Cancellation stops future billing, but subscribers keep access until the **end of the paid billing period**. A free trial lasts **7 days** and then automatically converts to a paid plan unless canceled before the trial ends. **Plan downgrades take effect on the next billing cycle**; upgrades take effect immediately and may cause a prorated charge. A canceled subscription is not automatically refunded for unused days."
+    }
+  ],
+  "answer": "No. A discount code must be applied at checkout and **cannot be retroactively applied after payment**. [2]",
+  "judge_model": "qwen2.5:3b",
+  "judgment": {
+    "claims": [
+      {
+        "claim": "A discount code must be applied at checkout and cannot be retroactively applied after payment.",
+        "status": "supported",
+        "evidence_ids": [
+          1
+        ],
+        "reason": "The evidence from 'payments_and_invoices.md' states, 'A discount code must be applied at checkout and cannot be retroactively applied after payment.'"
+      }
+    ]
+  },
+  "groundedness_score": 1.0
+}

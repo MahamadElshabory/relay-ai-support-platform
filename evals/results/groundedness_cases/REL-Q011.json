@@ -1,0 +1,53 @@
+{
+  "id": "REL-Q011",
+  "question": "How long does standard delivery take once my parcel is dispatched?",
+  "expected_source": "shipping_and_delivery.md",
+  "answer_model": "gemma2:2b",
+  "evidence": [
+    {
+      "chunk_id": "004948c8-8451-4eb6-86d4-78c12352727a",
+      "document_id": "95aa244f-1ca6-4dba-851e-7bd9c015a351",
+      "source": "shipping_and_delivery.md",
+      "content": "# Shipping and Delivery Guide This is a fictional support policy for the Relay evaluation dataset. **Standard shipping takes 3–5 business days after dispatch**; **express shipping takes 1–2 business days after dispatch**. Customers receive a tracking link by email when the package is dispatched. Tracking updates can take up to **24 hours** to appear. If a package has not arrived **2 business days after the estimated delivery date**, the customer should contact support for a missing-package investigation. Delivery times exclude weekends and public holidays. For international orders, **customs fees and import taxes are not included** in the checkout shipping price. This page concerns shipped orders, not editing an order before dispatch."
+    },
+    {
+      "chunk_id": "1ec9750b-8ee7-48e0-8c7f-d0493cd87f72",
+      "document_id": "592b1f5a-7969-4490-9125-d83dd60fa910",
+      "source": "damaged_items.md",
+      "content": "# Damaged or Defective Items on Arrival This is a fictional support policy for the Relay evaluation dataset. If an item arrives physically damaged or does not work on arrival, the customer must **report the issue within 72 hours of delivery**. The claim should include the order number and **clear photographs of the item and shipping packaging**. After verification, the customer may choose a **replacement or refund**. Customers must **keep all packaging for 14 days** and must not ship the damaged item back until support gives instructions. If a replacement is approved, it ships within **2 business days** after approval. This arrival-damage process is separate from the standard longer-term product warranty."
+    },
+    {
+      "chunk_id": "d0fe97b9-16fd-441a-a73d-3cd1dd9f3d05",
+      "document_id": "f682bc69-eaac-4fbb-9258-11647b419ec9",
+      "source": "order_changes.md",
+      "content": "# Order Changes and Cancellations This is a fictional support policy for the Relay evaluation dataset. Customers may cancel an order **before it is packed**. A shipping address may be changed **before dispatch** by contacting support with the order number; once the courier has received the package, the address cannot be edited through Relay. **Two separate orders cannot be combined** into one shipment. A pre-order can also be canceled until packing begins. Once an order is marked **shipped**, it cannot be canceled or changed; the customer may use the standard returns process after delivery if eligible. An order confirmation email does not by itself mean the order is packed."
+    },
+    {
+      "chunk_id": "47797072-ac0f-4a78-be9e-f73b8fb4da92",
+      "document_id": "68b019dc-a539-4a8c-8640-dec65484cd19",
+      "source": "refund_policy.md",
+      "content": "# Return and Refund Policy This is a fictional support policy for the Relay evaluation dataset. Unopened, unused products in their original packaging may be returned within **21 calendar days of delivery**. Customers must provide their order number as proof of purchase. A return label is emailed within **48 hours** after the return request is approved. Once the returned item is inspected, the refund is issued to the **original payment method within 7 business days**. Items marked **final sale** are not eligible for ordinary returns; defective-item exceptions are handled under the damaged-items procedure. Refund timelines start after inspection, not after the customer submits a request."
+    },
+    {
+      "chunk_id": "24403da2-682b-4ab5-9c6d-44996f24ce0e",
+      "document_id": "771a3c7b-01d6-440f-bbbe-857709701b8a",
+      "source": "warranty.md",
+      "content": "# Electronic Product Warranty This is a fictional support policy for the Relay evaluation dataset. Eligible electronic products include a **12-month limited warranty starting on the delivery date**. Warranty claims require the product's **serial number and proof of purchase**. Covered manufacturing faults are assessed through an **authorized repair center**. **Accidental drops and liquid damage are not covered** by this limited warranty. A warranty replacement does **not** start a new 12-month term; coverage continues only for the remaining original warranty period. This is distinct from the 72-hour process for items that arrive damaged."
+    }
+  ],
+  "answer": "Standard shipping takes 3–5 business days after dispatch. [1]",
+  "judge_model": "qwen2.5:3b",
+  "judgment": {
+    "claims": [
+      {
+        "claim": "Standard delivery takes 3–5 business days after dispatch.",
+        "status": "supported",
+        "evidence_ids": [
+          1
+        ],
+        "reason": "The evidence states, 'Standardising takes 3–5 business days after dispatch.' This directly supports the claim."
+      }
+    ]
+  },
+  "groundedness_score": 1.0
+}

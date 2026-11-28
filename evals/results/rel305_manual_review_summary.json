@@ -1,0 +1,13 @@
+{
+  "questions_reviewed": 10,
+  "claims_reviewed": 10,
+  "agree": 10,
+  "disagree": 0,
+  "uncertain": 0,
+  "agreement_among_certain": 1.0,
+  "agreement_out_of_all": 1.0,
+  "rows_reporting_missed_claims": 0,
+  "answer_relevance": {
+    "yes": 10
+  }
+}

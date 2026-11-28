@@ -1,0 +1,19 @@
+{
+  "id": "REL-Q026",
+  "question": "Which payment cards and wallets are supported at checkout?",
+  "answer": "Relay's demo merchant accepts Visa, Mastercard, and supported mobile wallets. [1]",
+  "judge_model": "qwen2.5:3b",
+  "judgment": {
+    "claims": [
+      {
+        "claim": "Relay's demo merchant accepts Visa, Mastercard, and supported mobile wallets.",
+        "status": "supported",
+        "evidence_ids": [
+          1
+        ],
+        "reason": "The evidence states, 'Relay's demo merchant accepts **Visa, Mastercard, and supported mobile wallets**.' This directly supports the claim."
+      }
+    ]
+  },
+  "groundedness_score": 1.0
+}

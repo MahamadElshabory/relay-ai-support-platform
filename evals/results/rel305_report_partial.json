@@ -1,0 +1,2198 @@
+{
+  "dense": {
+    "summary": {
+      "recall_at_1": 0.9555555555555556,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9777777777777777,
+      "p50_ms": 2967.7186999761034,
+      "p95_ms": 3119.6512000169605
+    },
+    "questions": [
+      {
+        "id": "REL-Q001",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "order_changes.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3128.15
+      },
+      {
+        "id": "REL-Q002",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "damaged_items.md",
+          "gift_cards.md",
+          "order_changes.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2967.42
+      },
+      {
+        "id": "REL-Q003",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2782.21
+      },
+      {
+        "id": "REL-Q004",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2776.74
+      },
+      {
+        "id": "REL-Q005",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "order_changes.md",
+          "damaged_items.md",
+          "gift_cards.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2851.1
+      },
+      {
+        "id": "REL-Q006",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "shipping_and_delivery.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2760.61
+      },
+      {
+        "id": "REL-Q007",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "order_changes.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2777.8
+      },
+      {
+        "id": "REL-Q008",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "order_changes.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2823.73
+      },
+      {
+        "id": "REL-Q009",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "order_changes.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2792.21
+      },
+      {
+        "id": "REL-Q010",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "warranty.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2720.0
+      },
+      {
+        "id": "REL-Q011",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2785.49
+      },
+      {
+        "id": "REL-Q012",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "refund_policy.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2761.57
+      },
+      {
+        "id": "REL-Q013",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2784.22
+      },
+      {
+        "id": "REL-Q014",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2777.13
+      },
+      {
+        "id": "REL-Q015",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2712.2
+      },
+      {
+        "id": "REL-Q016",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "shipping_and_delivery.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2786.08
+      },
+      {
+        "id": "REL-Q017",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2772.62
+      },
+      {
+        "id": "REL-Q018",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "payments_and_invoices.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3004.35
+      },
+      {
+        "id": "REL-Q019",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "subscriptions.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3119.65
+      },
+      {
+        "id": "REL-Q020",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3086.61
+      },
+      {
+        "id": "REL-Q021",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3054.42
+      },
+      {
+        "id": "REL-Q022",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3103.93
+      },
+      {
+        "id": "REL-Q023",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "warranty.md",
+          "refund_policy.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3070.85
+      },
+      {
+        "id": "REL-Q024",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3096.5
+      },
+      {
+        "id": "REL-Q025",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3054.05
+      },
+      {
+        "id": "REL-Q026",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "order_changes.md",
+          "warranty.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.5,
+        "latency_ms": 3040.14
+      },
+      {
+        "id": "REL-Q027",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md",
+          "account_access.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3069.46
+      },
+      {
+        "id": "REL-Q028",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3072.96
+      },
+      {
+        "id": "REL-Q029",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "refund_policy.md",
+          "warranty.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3077.4
+      },
+      {
+        "id": "REL-Q030",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "order_changes.md",
+          "refund_policy.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.5,
+        "latency_ms": 2760.81
+      },
+      {
+        "id": "REL-Q031",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "account_access.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2796.49
+      },
+      {
+        "id": "REL-Q032",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "order_changes.md",
+          "account_access.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2777.5
+      },
+      {
+        "id": "REL-Q033",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "order_changes.md",
+          "account_access.md",
+          "payments_and_invoices.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2756.68
+      },
+      {
+        "id": "REL-Q034",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "account_access.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2791.83
+      },
+      {
+        "id": "REL-Q035",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "gift_cards.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2778.42
+      },
+      {
+        "id": "REL-Q036",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "subscriptions.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2967.72
+      },
+      {
+        "id": "REL-Q037",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3166.32
+      },
+      {
+        "id": "REL-Q038",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3091.44
+      },
+      {
+        "id": "REL-Q039",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "subscriptions.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3069.67
+      },
+      {
+        "id": "REL-Q040",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "subscriptions.md",
+          "damaged_items.md",
+          "account_access.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3085.85
+      },
+      {
+        "id": "REL-Q041",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "warranty.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3040.13
+      },
+      {
+        "id": "REL-Q042",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "refund_policy.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3081.66
+      },
+      {
+        "id": "REL-Q043",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3084.23
+      },
+      {
+        "id": "REL-Q044",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "refund_policy.md",
+          "account_access.md",
+          "payments_and_invoices.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3038.22
+      },
+      {
+        "id": "REL-Q045",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "account_access.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3040.93
+      }
+    ]
+  },
+  "hybrid": {
+    "summary": {
+      "recall_at_1": 0.9555555555555556,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9777777777777777,
+      "p50_ms": 2878.5760999890044,
+      "p95_ms": 3124.2642999859527
+    },
+    "questions": [
+      {
+        "id": "REL-Q001",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "order_changes.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2893.25
+      },
+      {
+        "id": "REL-Q002",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "damaged_items.md",
+          "gift_cards.md",
+          "order_changes.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2777.42
+      },
+      {
+        "id": "REL-Q003",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2772.6
+      },
+      {
+        "id": "REL-Q004",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2741.08
+      },
+      {
+        "id": "REL-Q005",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "order_changes.md",
+          "damaged_items.md",
+          "gift_cards.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2764.18
+      },
+      {
+        "id": "REL-Q006",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "shipping_and_delivery.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2777.13
+      },
+      {
+        "id": "REL-Q007",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "order_changes.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2878.58
+      },
+      {
+        "id": "REL-Q008",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "order_changes.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2773.78
+      },
+      {
+        "id": "REL-Q009",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "order_changes.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2790.41
+      },
+      {
+        "id": "REL-Q010",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "warranty.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2813.02
+      },
+      {
+        "id": "REL-Q011",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2792.03
+      },
+      {
+        "id": "REL-Q012",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "refund_policy.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2910.29
+      },
+      {
+        "id": "REL-Q013",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3058.11
+      },
+      {
+        "id": "REL-Q014",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3102.63
+      },
+      {
+        "id": "REL-Q015",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3080.28
+      },
+      {
+        "id": "REL-Q016",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "shipping_and_delivery.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3080.26
+      },
+      {
+        "id": "REL-Q017",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3013.21
+      },
+      {
+        "id": "REL-Q018",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "payments_and_invoices.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3119.18
+      },
+      {
+        "id": "REL-Q019",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "subscriptions.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3058.92
+      },
+      {
+        "id": "REL-Q020",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3124.26
+      },
+      {
+        "id": "REL-Q021",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2939.3
+      },
+      {
+        "id": "REL-Q022",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2763.93
+      },
+      {
+        "id": "REL-Q023",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "warranty.md",
+          "refund_policy.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2762.53
+      },
+      {
+        "id": "REL-Q024",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2859.03
+      },
+      {
+        "id": "REL-Q025",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2779.74
+      },
+      {
+        "id": "REL-Q026",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "order_changes.md",
+          "warranty.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.5,
+        "latency_ms": 2775.04
+      },
+      {
+        "id": "REL-Q027",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "gift_cards.md",
+          "account_access.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2787.31
+      },
+      {
+        "id": "REL-Q028",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2746.03
+      },
+      {
+        "id": "REL-Q029",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "refund_policy.md",
+          "warranty.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2792.78
+      },
+      {
+        "id": "REL-Q030",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "order_changes.md",
+          "refund_policy.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.5,
+        "latency_ms": 2797.83
+      },
+      {
+        "id": "REL-Q031",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "account_access.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2892.33
+      },
+      {
+        "id": "REL-Q032",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "order_changes.md",
+          "account_access.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3136.48
+      },
+      {
+        "id": "REL-Q033",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "order_changes.md",
+          "account_access.md",
+          "payments_and_invoices.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3132.54
+      },
+      {
+        "id": "REL-Q034",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "account_access.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3022.04
+      },
+      {
+        "id": "REL-Q035",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "gift_cards.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3032.53
+      },
+      {
+        "id": "REL-Q036",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "subscriptions.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3087.79
+      },
+      {
+        "id": "REL-Q037",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3085.49
+      },
+      {
+        "id": "REL-Q038",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3088.68
+      },
+      {
+        "id": "REL-Q039",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "subscriptions.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3078.94
+      },
+      {
+        "id": "REL-Q040",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "subscriptions.md",
+          "damaged_items.md",
+          "account_access.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3097.67
+      },
+      {
+        "id": "REL-Q041",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "warranty.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2900.55
+      },
+      {
+        "id": "REL-Q042",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "refund_policy.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2785.58
+      },
+      {
+        "id": "REL-Q043",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2777.99
+      },
+      {
+        "id": "REL-Q044",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "refund_policy.md",
+          "account_access.md",
+          "payments_and_invoices.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2780.9
+      },
+      {
+        "id": "REL-Q045",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "account_access.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2760.13
+      }
+    ]
+  },
+  "hybrid_rerank": {
+    "summary": {
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "p50_ms": 3386.9953000103123,
+      "p95_ms": 3498.0526999861468
+    },
+    "questions": [
+      {
+        "id": "REL-Q001",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "warranty.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3178.9
+      },
+      {
+        "id": "REL-Q002",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "gift_cards.md",
+          "order_changes.md",
+          "damaged_items.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3207.77
+      },
+      {
+        "id": "REL-Q003",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "damaged_items.md",
+          "payments_and_invoices.md",
+          "shipping_and_delivery.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3206.29
+      },
+      {
+        "id": "REL-Q004",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "subscriptions.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3581.5
+      },
+      {
+        "id": "REL-Q005",
+        "expected_source": "refund_policy.md",
+        "retrieved_sources": [
+          "refund_policy.md",
+          "order_changes.md",
+          "damaged_items.md",
+          "gift_cards.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3529.03
+      },
+      {
+        "id": "REL-Q006",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "warranty.md",
+          "refund_policy.md",
+          "shipping_and_delivery.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3402.71
+      },
+      {
+        "id": "REL-Q007",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "warranty.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3434.6
+      },
+      {
+        "id": "REL-Q008",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "shipping_and_delivery.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3454.14
+      },
+      {
+        "id": "REL-Q009",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "order_changes.md",
+          "refund_policy.md",
+          "shipping_and_delivery.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3403.89
+      },
+      {
+        "id": "REL-Q010",
+        "expected_source": "damaged_items.md",
+        "retrieved_sources": [
+          "damaged_items.md",
+          "refund_policy.md",
+          "warranty.md",
+          "shipping_and_delivery.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3364.51
+      },
+      {
+        "id": "REL-Q011",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "refund_policy.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3422.93
+      },
+      {
+        "id": "REL-Q012",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "refund_policy.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3375.28
+      },
+      {
+        "id": "REL-Q013",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "account_access.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3432.84
+      },
+      {
+        "id": "REL-Q014",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3447.3
+      },
+      {
+        "id": "REL-Q015",
+        "expected_source": "shipping_and_delivery.md",
+        "retrieved_sources": [
+          "shipping_and_delivery.md",
+          "payments_and_invoices.md",
+          "gift_cards.md",
+          "damaged_items.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3339.01
+      },
+      {
+        "id": "REL-Q016",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "subscriptions.md",
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "gift_cards.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3386.04
+      },
+      {
+        "id": "REL-Q017",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "warranty.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3466.15
+      },
+      {
+        "id": "REL-Q018",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3409.86
+      },
+      {
+        "id": "REL-Q019",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "subscriptions.md",
+          "damaged_items.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3396.43
+      },
+      {
+        "id": "REL-Q020",
+        "expected_source": "order_changes.md",
+        "retrieved_sources": [
+          "order_changes.md",
+          "shipping_and_delivery.md",
+          "damaged_items.md",
+          "subscriptions.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3448.98
+      },
+      {
+        "id": "REL-Q021",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3439.91
+      },
+      {
+        "id": "REL-Q022",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "order_changes.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3376.96
+      },
+      {
+        "id": "REL-Q023",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "gift_cards.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3435.58
+      },
+      {
+        "id": "REL-Q024",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "refund_policy.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3403.61
+      },
+      {
+        "id": "REL-Q025",
+        "expected_source": "account_access.md",
+        "retrieved_sources": [
+          "account_access.md",
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "warranty.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3381.2
+      },
+      {
+        "id": "REL-Q026",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "gift_cards.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3449.82
+      },
+      {
+        "id": "REL-Q027",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "gift_cards.md",
+          "subscriptions.md",
+          "refund_policy.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3498.05
+      },
+      {
+        "id": "REL-Q028",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "shipping_and_delivery.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3405.61
+      },
+      {
+        "id": "REL-Q029",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "subscriptions.md",
+          "gift_cards.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3198.43
+      },
+      {
+        "id": "REL-Q030",
+        "expected_source": "payments_and_invoices.md",
+        "retrieved_sources": [
+          "payments_and_invoices.md",
+          "gift_cards.md",
+          "refund_policy.md",
+          "order_changes.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3136.03
+      },
+      {
+        "id": "REL-Q031",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "warranty.md",
+          "gift_cards.md",
+          "refund_policy.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2980.33
+      },
+      {
+        "id": "REL-Q032",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3060.43
+      },
+      {
+        "id": "REL-Q033",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "account_access.md",
+          "order_changes.md",
+          "payments_and_invoices.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3065.36
+      },
+      {
+        "id": "REL-Q034",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "shipping_and_delivery.md",
+          "damaged_items.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3099.44
+      },
+      {
+        "id": "REL-Q035",
+        "expected_source": "subscriptions.md",
+        "retrieved_sources": [
+          "subscriptions.md",
+          "order_changes.md",
+          "damaged_items.md",
+          "account_access.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3108.87
+      },
+      {
+        "id": "REL-Q036",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "shipping_and_delivery.md",
+          "refund_policy.md",
+          "damaged_items.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 2999.53
+      },
+      {
+        "id": "REL-Q037",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "payments_and_invoices.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3346.29
+      },
+      {
+        "id": "REL-Q038",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "gift_cards.md",
+          "shipping_and_delivery.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3366.1
+      },
+      {
+        "id": "REL-Q039",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "subscriptions.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3386.79
+      },
+      {
+        "id": "REL-Q040",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "damaged_items.md",
+          "subscriptions.md",
+          "refund_policy.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3439.97
+      },
+      {
+        "id": "REL-Q041",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "damaged_items.md",
+          "refund_policy.md",
+          "order_changes.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3387.0
+      },
+      {
+        "id": "REL-Q042",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "damaged_items.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3351.62
+      },
+      {
+        "id": "REL-Q043",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "warranty.md",
+          "subscriptions.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3432.01
+      },
+      {
+        "id": "REL-Q044",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "refund_policy.md",
+          "subscriptions.md",
+          "damaged_items.md",
+          "payments_and_invoices.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3413.96
+      },
+      {
+        "id": "REL-Q045",
+        "expected_source": "gift_cards.md",
+        "retrieved_sources": [
+          "gift_cards.md",
+          "payments_and_invoices.md",
+          "refund_policy.md",
+          "warranty.md",
+          "account_access.md"
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "latency_ms": 3324.4
+      }
+    ]
+  }
+}
