@@ -4,3 +4,4 @@ from app.models.document import KBDocument
 from app.models.chunk import KBChunk
 from app.models.ticket import Ticket
 from app.models.ticket_message import TicketMessage
+from app.models.usage_event import UsageEvent
