@@ -3,8 +3,13 @@ import json
 from decimal import Decimal
 
 from pydantic import BaseModel, ConfigDict, Field
+from sqlalchemy.orm import Session
 
+from app.api.dependencies import TenantContext
+from app.models.order import Order
+from app.models.approval_request import ApprovalRequest
 from app.services.agent.runner import AgentTool
+from app.services.agent.db_timeout import apply_agent_statement_timeout
 
 
 class IssueRefundArgs(BaseModel):
@@ -31,21 +36,65 @@ class IssueRefundArgs(BaseModel):
     )
 
 
-def build_issue_refund_tool() -> AgentTool:
+def build_issue_refund_tool(
+    *,
+    ctx: TenantContext,
+    db: Session,
+) -> AgentTool:
 
     def execute(args: BaseModel) -> str:
-        # Validate the requested refund.
-        IssueRefundArgs.model_validate(args)
+        validated = IssueRefundArgs.model_validate(args)
 
-        # No database mutation or payment API call.
-        # Human approval has not been implemented yet.
+        apply_agent_statement_timeout(db)
+        
+        # Step 1: Find the order within the
+        # authenticated tenant only.
+        order = (
+            db.query(Order)
+            .filter(
+                Order.tenant_id == ctx.tenant_id,
+                Order.order_number == validated.order_id,
+            )
+            .first()
+        )
+
+        if order is None:
+            return json.dumps({
+                "error": "order_not_found",
+                "refund_issued": False,
+                "approval_request_created": False,
+            })
+
+        # Step 2: Create a PENDING approval request.
+        # This does not issue a refund.
+        approval = ApprovalRequest(
+            tenant_id=ctx.tenant_id,
+            order_id=order.id,
+            requested_by_user_id=ctx.user_id,
+            amount=validated.amount,
+            currency=validated.currency,
+            reason=validated.reason,
+            status="pending",
+        )
+
+        try:
+            db.add(approval)
+            db.commit()
+            db.refresh(approval)
+        except Exception:
+            db.rollback()
+            raise
+
+        # Step 3: Return the approval request ID.
         return json.dumps({
             "status": "requires_human_approval",
+            "approval_request_id": approval.id,
+            "approval_request_created": True,
             "refund_issued": False,
-            "approval_request_created": False,
             "message": (
-                "No refund has been issued. "
-                "Human approval is required."
+                "The refund request is pending "
+                "human approval. No refund "
+                "has been issued."
             ),
         })
 

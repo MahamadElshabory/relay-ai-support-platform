@@ -1,6 +1,8 @@
 """Small Qdrant HTTP adapter; avoids coupling the app to a specific client SDK."""
 import httpx
 from app.core.config import get_settings
+from app.services.agent.deadline import bounded_httpx_timeout
+from app.services.agent.deadline import bounded_httpx_timeout
 
 
 class QdrantVectors:
@@ -10,7 +12,11 @@ class QdrantVectors:
         self.collection = settings.qdrant_collection
 
     def ensure(self, dimensions: int):
-        with httpx.Client(timeout=15) as client:
+        with httpx.Client(
+            timeout=bounded_httpx_timeout(
+                httpx.Timeout(15.0)
+            )
+        ) as client:
             response = client.get(f'{self.url}/collections/{self.collection}')
             if response.status_code == 404:
                 created = client.put(
@@ -28,7 +34,11 @@ class QdrantVectors:
 
     def upsert(self, points: list[dict], dimensions: int):
         self.ensure(dimensions)
-        with httpx.Client(timeout=30) as client:
+        with httpx.Client(
+            timeout=bounded_httpx_timeout(
+                httpx.Timeout(30.0)
+            )
+        ) as client:
             response = client.put(
                 f'{self.url}/collections/{self.collection}/points?wait=true',
                 json={'points': points},
@@ -36,7 +46,11 @@ class QdrantVectors:
             response.raise_for_status()
 
     def search(self, tenant_id: str, vector: list[float], limit: int):
-        with httpx.Client(timeout=30) as client:
+        with httpx.Client(
+            timeout=bounded_httpx_timeout(
+                httpx.Timeout(30.0)
+            )
+        ) as client:
             response = client.post(
                 f'{self.url}/collections/{self.collection}/points/query',
                 json={
@@ -55,7 +69,11 @@ class QdrantVectors:
         ]
 
     def delete_document(self, tenant_id: str, document_id: str):
-        with httpx.Client(timeout=15) as client:
+        with httpx.Client(
+            timeout=bounded_httpx_timeout(
+                httpx.Timeout(15.0)
+            )
+        ) as client:
             exists = client.get(f'{self.url}/collections/{self.collection}')
             if exists.status_code == 404:
                 return

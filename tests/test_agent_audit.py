@@ -15,6 +15,7 @@ from tests.conftest import user
 from tests.helpers import ticket
 import pytest
 from app.services.agent.runner import AgentStepLimitExceeded
+from app.services.agent.runner import AgentRunTimeout
 
 
 class ScriptedProvider:
@@ -201,6 +202,87 @@ def test_failed_agent_run_is_audited(
 
         assert error_details["error_type"] == (
             expected_error.__name__
+        )
+
+    finally:
+        db_generator.close()
+
+
+def test_agent_timeout_is_audited(client, monkeypatch):
+    clock = [0.0]
+
+    # Simulate elapsed time without sleeping.
+    monkeypatch.setattr(
+        "app.services.agent.runner.monotonic",
+        lambda: clock[0],
+    )
+
+    class SlowProvider:
+        def generate(self, messages, model):
+            # Model takes 2 simulated seconds.
+            clock[0] += 2.0
+
+            return LLMResponse(
+                text=json.dumps({
+                    "action": "final_answer",
+                    "answer": "Your order has shipped.",
+                }),
+                model=model,
+            )
+
+    headers = user(client, "audit-timeout")
+    ticket_id = ticket(client, headers)
+
+    db_generator = client.app.dependency_overrides[get_db]()
+    db = next(db_generator)
+
+    try:
+        tenant_id = db.get(Ticket, ticket_id).tenant_id
+
+        ctx = TenantContext(
+            tenant_id=tenant_id,
+            user_id="test-user",
+        )
+
+        audit = AgentAuditRecorder(
+            db=db,
+            ctx=ctx,
+        )
+
+        runner = AgentRunner(
+            provider=SlowProvider(),
+            model="mock-model",
+            tools=[],
+            max_steps=3,
+            run_timeout_seconds=1.0,
+            audit=audit,
+        )
+
+        # The agent must reject the late answer.
+        with pytest.raises(AgentRunTimeout):
+            runner.run("Where is my order?")
+
+        run = db.get(AgentRun, audit.run_id)
+
+        assert run is not None
+        assert run.status == "failed"
+        assert run.final_answer is None
+        assert run.finished_at is not None
+
+        steps = (
+            db.query(AgentStep)
+            .filter(AgentStep.run_id == run.id)
+            .order_by(AgentStep.step_number)
+            .all()
+        )
+
+        assert len(steps) == 1
+        assert steps[0].event_type == "agent_error"
+
+        error_details = json.loads(steps[0].details)
+
+        assert error_details["error_type"] == (
+            "AgentRunTimeout"
         )
 
     finally:

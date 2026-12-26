@@ -9,6 +9,7 @@ from app.models.ticket import Ticket
 from app.models.ticket_message import TicketMessage
 from app.repositories.tenant import TenantRepository
 from app.services.agent.runner import AgentTool
+from app.services.agent.db_timeout import apply_agent_statement_timeout
 
 
 class TicketHistoryArgs(BaseModel):
@@ -39,6 +40,8 @@ def build_ticket_history_tool(
                 "error": "ticket_not_found"
             })
 
+        apply_agent_statement_timeout(db)
+        
         # Read messages only for the authenticated tenant.
         messages = (
             db.query(TicketMessage)

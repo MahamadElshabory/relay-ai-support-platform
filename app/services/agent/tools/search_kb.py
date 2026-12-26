@@ -5,6 +5,10 @@ from typing import Any, Protocol
 from pydantic import BaseModel, ConfigDict, Field
 
 from app.services.agent.runner import AgentTool
+from app.services.agent.deadline import (
+    has_active_deadline,
+    remaining_seconds,
+)
 
 
 class SearchKBArgs(BaseModel):
@@ -32,8 +36,13 @@ def build_search_kb_tool(
     if not tenant_id:
         raise ValueError("Trusted tenant_id is required")
 
+    
     def execute(args: BaseModel) -> str:
         validated = SearchKBArgs.model_validate(args)
+
+        # Check before retrieval.
+        if has_active_deadline():
+            remaining_seconds()
 
         results = retriever.search(
             tenant_id=tenant_id,
@@ -41,11 +50,16 @@ def build_search_kb_tool(
             limit=validated.limit,
         )
 
+        # Check after retrieval.
+        if has_active_deadline():
+            remaining_seconds()
+
         return json.dumps(
             {"results": results},
             ensure_ascii=False,
             default=str,
         )
+
 
     return AgentTool(
         name="search_kb",

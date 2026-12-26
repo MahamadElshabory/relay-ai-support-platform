@@ -7,6 +7,9 @@ from sqlalchemy.orm import Session
 from app.api.dependencies import TenantContext
 from app.models.order import Order
 from app.services.agent.runner import AgentTool
+from app.services.agent.db_timeout import (
+    apply_agent_statement_timeout,
+)
 
 
 class LookupOrderArgs(BaseModel):
@@ -27,7 +30,11 @@ def build_lookup_order_tool(
 
     def execute(args: BaseModel) -> str:
         validated = LookupOrderArgs.model_validate(args)
-
+        
+        
+        # to PostgreSQL queries.
+        apply_agent_statement_timeout(db)
+        
         order = (
             db.query(Order)
             .filter(

@@ -85,14 +85,25 @@ def test_agent_looks_up_real_order(client):
         assert answer == "Your order 123 is shipped."
         assert len(provider.calls) == 2
 
-        # Verify the model received the actual
-        # database result before its final answer.
+        
+        # Verify the model received the real database result.
         second_call_messages = provider.calls[1]
 
-        assert any(
-            '"status": "shipped"' in message["content"]
-            for message in second_call_messages
-        )
+        # The last message contains the wrapped tool result.
+        tool_message = second_call_messages[-1]["content"]
+
+        # Extract the JSON payload from the untrusted wrapper.
+        payload_text = tool_message.split("\n", 1)[1]
+        payload = json.loads(payload_text)
+
+        assert payload["source"] == "untrusted_tool_result"
+        assert payload["tool"] == "lookup_order"
+
+        # The tool's content is itself a JSON string.
+        order_result = json.loads(payload["content"])
+
+        assert order_result["order_id"] == "123"
+        assert order_result["status"] == "shipped"
 
     finally:
         db_generator.close()

@@ -1,7 +1,7 @@
 
 import pytest
 from pydantic import BaseModel, ConfigDict, ValidationError
-
+from app.services.agent.runner import AgentArgumentRepairFailed
 from app.services.llm.provider import LLMResponse
 from app.services.agent.runner import (
     AgentRunner,
@@ -109,6 +109,7 @@ def test_unknown_tool_is_rejected():
         runner.run("Delete everything")
 
 
+
 def test_invalid_tool_arguments_are_rejected():
 
     provider = ScriptedProvider([
@@ -121,10 +122,13 @@ def test_invalid_tool_arguments_are_rejected():
         provider=provider,
         model="mock-model",
         tools=[make_tool()],
+        max_steps=1,
     )
 
-    with pytest.raises(ValidationError):
+    with pytest.raises(AgentArgumentRepairFailed):
         runner.run("Where is my order?")
+
+    assert len(provider.calls) == 1
 
 
 

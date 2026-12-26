@@ -4,6 +4,7 @@ from app.db import session
 from app.repositories.tenant import TenantRepository
 from app.services.embeddings import OllamaEmbeddings
 from app.services.vectors import QdrantVectors
+from app.services.agent.db_timeout import apply_agent_statement_timeout
 
 
 class Retriever(Protocol):
@@ -18,14 +19,39 @@ class DenseRetriever:
         vector = self.embedder.embed([query])[0]
         return self.vectors.search(tenant_id, vector, limit)
 
+
 class SparseRetriever:
-    def __init__(self, db: session, context: TenantContext):
-        self.repository = TenantRepository(db, context)
-        
-    def search(self, tenant_id: str, query: str, limit: int) -> list[dict]:
+
+    def __init__(
+        self,
+        db: session,
+        context: TenantContext,
+    ):
+        self.db = db
+        self.repository = TenantRepository(
+            db,
+            context,
+        )
+
+    def search(
+        self,
+        tenant_id: str,
+        query: str,
+        limit: int,
+    ) -> list[dict]:
+
         if tenant_id != self.repository.context.tenant_id:
             raise ValueError("Tenant context mismatch")
-        return self.repository.search_chunks(query, limit)
+
+        # Apply the remaining agent time budget
+        # before querying PostgreSQL.
+        apply_agent_statement_timeout(self.db)
+
+        return self.repository.search_chunks(
+            query,
+            limit,
+        )
+
 
 
 class HybridRetriever :
